@@ -1,3 +1,5 @@
+import os
+
 LINE = ("I spent weeks holding up this crooked star, forty ornaments and the cat "
         "that used my branches as a ladder, and at 6 a.m. on Christmas morning "
         "they shook my presents and called me the decoration.")
