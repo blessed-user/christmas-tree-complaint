@@ -1,5 +1,6 @@
-LINE = ("I held up this crooked star and forty ornaments while the cat climbed my "
-        "spine for weeks, then at 6 a.m. on Christmas morning they called me the present.")
+LINE = ("I spent weeks holding up this crooked star, forty ornaments and the cat "
+        "that used my branches as a ladder, and at 6 a.m. on Christmas morning "
+        "they shook my presents and called me the decoration.")
 
 assert 1 <= len(LINE) <= 200, len(LINE)
 
